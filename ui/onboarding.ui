@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>460</width><height>380</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PDA - Bienvenida</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    QWidget { background-color: #101318; color: #E6E8EB; font-family: 'Segoe UI', sans-serif; }
+    QFrame#card { background-color: rgba(30, 34, 41, 0.96); border-radius: 20px; border: 1px solid rgba(255,255,255,0.08); }
+    QLabel#lbl_titulo { font-size: 26px; font-weight: 700; color: #58B6FF; }
+    QLabel#lbl_subtitulo { font-size: 14px; color: #A1A8B3; }
+    QLabel#lbl_help { font-size: 13px; color: #C0C6D0; }
+    QLabel#lbl_step1, QLabel#lbl_step2, QLabel#lbl_step3 { font-size: 13px; color: #CED5E0; }
+    QLineEdit { background-color: #181E28; border: 1px solid #2D3647; border-radius: 12px; padding: 12px; font-size: 14px; color: #F3F6FA; }
+    QLineEdit:focus { border: 1px solid #58B6FF; }
+    QPushButton#btn_comenzar { background-color: #58B6FF; color: #081620; border-radius: 12px; padding: 14px; font-size: 14px; font-weight: 700; }
+    QPushButton#btn_comenzar:hover { background-color: #4097E5; }
+    QPushButton#btn_comenzar:pressed { background-color: #2F74B8; }
+    QPushButton#btn_skip { background-color: transparent; color: #8CA2BF; border: none; font-size: 12px; }
+    QPushButton#btn_skip:hover { color: #FFFFFF; }
+   </string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <property name="spacing"><number>10</number></property>
+   <property name="contentsMargins"><number>10</number><number>10</number><number>10</number><number>10</number></property>
+   <item>
+    <widget class="QFrame" name="card">
+     <layout class="QVBoxLayout" name="cardLayout">
+      <property name="spacing"><number>18</number></property>
+      <property name="contentsMargins"><number>24</number><number>24</number><number>24</number><number>24</number></property>
+      <item>
+       <widget class="QLabel" name="lbl_titulo">
+        <property name="text"><string>Bienvenido a PDA</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_subtitulo">
+        <property name="text"><string>Vamos a configurar tu espacio de trabajo para que puedas crear y ver tareas con rapidez.</string></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_help">
+        <property name="text"><string>Ingresa tu nombre para comenzar. Luego podrás abrir la agenda desde la bandeja del sistema.</string></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="infoLayout">
+        <property name="spacing"><number>8</number></property>
+        <item>
+         <widget class="QLabel" name="lbl_step1">
+          <property name="text"><string>• Tu perfil se guarda localmente y solo tú lo usas.</string></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_step2">
+          <property name="text"><string>• Después podrás agregar tareas, ver pendientes y completarlas.</string></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_step3">
+          <property name="text"><string>• La app se ejecuta en segundo plano y solo aparece cuando la necesites.</string></property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="input_nombre">
+        <property name="placeholderText"><string>Escribe tu nombre...</string></property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="buttonsLayout">
+        <item>
+         <widget class="QPushButton" name="btn_skip">
+          <property name="text"><string>Finalizar más tarde</string></property>
+          <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_comenzar">
+          <property name="text"><string>EMPEZAR AHORA</string></property>
+          <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

@@ -1,0 +1,50 @@
+# --- Entornos Virtuales (Especificados por el usuario) ---
+env/
+venv/
+ENV/
+.env/
+.venv/
+
+# --- Distribución y Construcción (Especificado por el usuario) ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Caché de Python y Compilación ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Configuraciones de Entorno (Variables Sensibles) ---
+# Es buena práctica no subir las credenciales ni configuraciones locales
+.env
+.venv
+env.bak
+venv.bak
+
+# --- Herramientas de Testing y Calidad de Código ---
+.pytest_cache/
+.tox/
+.coverage
+.cache
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Sistema Operativo (Opcional pero recomendado) ---
+.DS_Store
+Thumbs.db

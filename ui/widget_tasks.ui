@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>560</width><height>420</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PDA - Tareas</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    QWidget#Form { background: transparent; }
+    QFrame#main_frame { background-color: rgba(18, 18, 18, 230); border-radius: 18px; border: 1px solid rgba(255,255,255,15); }
+    QLabel#lbl_titulo { color: #00A2FF; font-size: 20px; font-weight: bold; }
+    QLabel#lbl_subtitulo { color: #CCCCCC; font-size: 13px; }
+    QLabel { color: #E0E0E0; font-size: 12px; }
+    QLineEdit, QTextEdit, QDateEdit { background-color: #1E1E1E; border: 1px solid #333333; border-radius: 10px; color: #F0F0F0; padding: 8px; }
+    QTextEdit { min-height: 100px; }
+    QListWidget { background: transparent; border: 1px solid rgba(255,255,255,10); border-radius: 12px; color: #E8E8E8; padding: 5px; }
+    QListWidget::item { padding: 10px; border-bottom: 1px solid rgba(255,255,255,10); }
+    QListWidget::item:selected { background-color: rgba(0,162,255,20); }
+    QPushButton { background-color: #00A2FF; color: #FFFFFF; border-radius: 10px; padding: 10px; font-weight: bold; }
+    QPushButton:hover { background-color: #0081CC; }
+    QPushButton:disabled { background-color: #444444; color: #888888; }
+   </string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <property name="contentsMargins"><number>12</number><number>12</number><number>12</number><number>12</number></property>
+   <item>
+    <widget class="QFrame" name="main_frame">
+     <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <property name="spacing"><number>18</number></property>
+      <item>
+       <widget class="QLabel" name="lbl_titulo">
+        <property name="text"><string>📌 Agenda PDA</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_subtitulo">
+        <property name="text"><string>Registra tareas y completa tu día con menos esfuerzo.</string></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout">
+        <item>
+         <widget class="QFrame" name="tasks_frame">
+          <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <property name="spacing"><number>12</number></property>
+           <item>
+            <widget class="QLabel" name="lbl_tareas_pendientes">
+             <property name="text"><string>Tareas pendientes</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QListWidget" name="list_tareas"/>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_2">
+             <item>
+              <widget class="QPushButton" name="btn_refrescar">
+               <property name="text"><string>Refrescar</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_marcar_como_hecha">
+               <property name="text"><string>Marcar completada</string></property>
+               <property name="enabled"><bool>false</bool></property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="form_frame">
+          <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+          <layout class="QVBoxLayout" name="verticalLayout_4">
+           <property name="spacing"><number>10</number></property>
+           <item>
+            <widget class="QLabel" name="lbl_form_titulo">
+             <property name="text"><string>Crear nueva tarea</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="lbl_titulo_tarea">
+             <property name="text"><string>Título</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="input_titulo">
+             <property name="placeholderText"><string>Ingresar título</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="lbl_descripcion_tarea">
+             <property name="text"><string>Descripción</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="input_descripcion"/>
+           </item>
+           <item>
+            <widget class="QLabel" name="lbl_fecha_tarea">
+             <property name="text"><string>Fecha de vencimiento</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QDateEdit" name="input_fecha">
+             <property name="calendarPopup"><bool>true</bool></property>
+             <property name="displayFormat"><string>dd/MM/yyyy</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_agregar_tarea">
+             <property name="text"><string>Agregar tarea</string></property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>
